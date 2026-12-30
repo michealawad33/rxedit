@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rxedit - patient notes in your terminal</title>
+<style>
+  body { font-family: sans-serif; max-width: 700px; margin: auto; padding: 24px; line-height: 1.6; }
+  h1, h2 { color: #0b6e6e; }
+  a.btn { display: inline-block; background: #0b6e6e; color: #fff; padding: 10px 16px; border-radius: 6px; margin: 4px 0; text-decoration: none; }
+  pre { background: #f2f2f2; color: #222; padding: 12px; overflow-x: auto; }
+</style>
+</head>
+<body>
+  <h1>rxedit</h1>
+  <p>A small command-line tool that helps doctors write clear visit notes and prescriptions.</p>
+
+  <h2>Features</h2>
+  <ul>
+    <li>Register patients step by step, and edit before saving</li>
+    <li>Expands abbreviations (bid → twice daily)</li>
+    <li>Warns when a medicine has no dose</li>
+    <li>Keeps every visit: 1st, 2nd, 3rd...</li>
+    <li>Shows patients in clear tables</li>
+  </ul>
+
+  <h2>Download (Linux)</h2>
+  <a class="btn" href="<https://github.com/kero0x1/rxedit/releases/latest/download/aarch64-unknown-linux-musl.tar.gz>">ARM (aarch64)</a>
+  <a class="btn" href="<https://github.com/kero0x1/rxedit/releases/latest/download/x86_64-unknown-linux-musl.tar.gz>">Intel / AMD (x86_64)</a>
+  <pre>tar -xzf *-unknown-linux-musl.tar.gz
+./rxedit</pre>
+
+  <h2>Pricing</h2>
+  <p>This prototype is free. A planned clinic version with password, encryption and backup would be a paid license.</p>
+
+  <p><strong>Note:</strong> this is a student prototype. Data is not encrypted, so use test data only.</p>
+  <p><a href="<https://github.com/micheal.awad/rxedit>">Source code on GitHub</a></p>
+</body>
+</html>
